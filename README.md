@@ -1,1 +1,1 @@
-# Dataset-for-defect-inspection-in-memory-device-images
+# Image dataset
