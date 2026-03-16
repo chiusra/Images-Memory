@@ -4,4 +4,4 @@ Dehaerne, E., Dey, B., Esfandiar, H., Verstraete, L., Suh, H.S., Halder, S., De 
 
 # Included SEM image
 
-!(DRAM_01.png)
+![](DRAM_01.png)
