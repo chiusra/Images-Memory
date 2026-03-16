@@ -1,4 +1,4 @@
-
+Dey, B., De Ridder, V., Blanco, V., Halder, S., Van Waeyenberge, B.: Addressing class imbalance and data limitations in advanced node semiconductor defect inspection: A generative approach for SEM images. In: 2024 International Symposium ELMAR, pp. 141–148 (2024).
 
 
 <img width="256" height="256" alt="Image" src="https://github.com/user-attachments/assets/4a99b56a-f6f8-4b78-8571-1bb33241ddda" />
